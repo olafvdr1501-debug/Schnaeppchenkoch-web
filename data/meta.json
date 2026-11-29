@@ -1,35 +1,35 @@
 {
- "erstellt": "2026-11-22",
+ "erstellt": "2026-11-29",
  "quelle": "OpenStreetMap (Geofabrik-Auszug Deutschland)",
  "lizenz": "© OpenStreetMap-Mitwirkende, ODbL",
- "maerkte": 25666,
+ "maerkte": 25700,
  "postleitzahlen": 8172,
  "kacheln": 70,
  "je_kette": {
   "aldi": 5,
-  "aldi-nord": 2211,
+  "aldi-nord": 2216,
   "aldi-sued": 2007,
-  "edeka": 5269,
-  "kaufland": 785,
-  "lidl": 3259,
+  "edeka": 5281,
+  "kaufland": 786,
+  "lidl": 3261,
   "marktkauf": 108,
-  "nahkauf": 482,
-  "netto": 4341,
-  "norma": 1350,
-  "penny": 2129,
+  "nahkauf": 481,
+  "netto": 4354,
+  "norma": 1351,
+  "penny": 2130,
   "rewe": 3720
  },
  "haendlerseiten": {
   "edeka": {
-   "domains": 475,
-   "maerkte": 796
+   "domains": 473,
+   "maerkte": 794
   },
   "marktkauf": {
-   "domains": 21,
-   "maerkte": 38
+   "domains": 22,
+   "maerkte": 39
   },
   "nahkauf": {
-   "domains": 21,
+   "domains": 22,
    "maerkte": 46
   },
   "rewe": {
@@ -38,13 +38,13 @@
   }
  },
  "angebotsregionen": {
-  "edeka-hessenring": 330,
+  "edeka-hessenring": 329,
   "edeka-minden-hannover": 1179,
   "edeka-nord": 536,
-  "edeka-nst": 500,
-  "edeka-rhein-ruhr": 583,
+  "edeka-nst": 501,
+  "edeka-rhein-ruhr": 584,
   "edeka-suedbayern": 851,
-  "edeka-suedwest": 961,
-  "offen": 329
+  "edeka-suedwest": 968,
+  "offen": 333
  }
 }
