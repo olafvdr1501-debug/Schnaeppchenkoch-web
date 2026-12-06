@@ -53,6 +53,7 @@
 "edeka-moeck.de": 3,
 "edeka-nuesken.de": 3,
 "edeka-schomacker.de": 3,
+"edeka-winkler.de": 3,
 "edeka-wittmann.de": 3,
 "edeka-zielke.de": 3,
 "frischecenter-burkowski.de": 3,
@@ -90,7 +91,6 @@
 "edeka-kreuzberg.de": 2,
 "edeka-kuhlmann.de": 2,
 "edeka-niehoff.de": 2,
-"edeka-patschull-darmstadt.de": 2,
 "edeka-paul.eu": 2,
 "edeka-peppler.de": 2,
 "edeka-pessios.de": 2,
@@ -103,7 +103,6 @@
 "edeka-weckert.de": 2,
 "edeka-weinberg.de": 2,
 "edeka-windmann.de": 2,
-"edeka-winkler.de": 2,
 "edekabehrens.de": 2,
 "edekacc.de": 2,
 "edekahaidorf.de": 2,
@@ -316,6 +315,7 @@
 "edeka-olaf-schneider.de": 1,
 "edeka-opladen.de": 1,
 "edeka-ortenberg.de": 1,
+"edeka-patschull-darmstadt.de": 1,
 "edeka-patzer.de": 1,
 "edeka-pauli.de": 1,
 "edeka-piotrowski.de": 1,
@@ -388,7 +388,6 @@
 "edeka-zierles.de": 1,
 "edeka-zutz.de": 1,
 "edeka.herdecke.grubendorfer.eu": 1,
-"edekabruder.de": 1,
 "edekafalk.de": 1,
 "edekafuhrmann.de": 1,
 "edekahandick.de": 1,
@@ -475,7 +474,7 @@
 "zukunftsmarkt-dorfmann.de": 1
 },
 "marktkauf": {
-"edeka.de": 10,
+"edeka.de": 11,
 "marktkauf-center.de": 5,
 "edeka-nientied.de": 2,
 "marktkauf-hesse.de": 2,
@@ -523,7 +522,7 @@
 "yuniq-lebensmittel.de": 1
 },
 "rewe": {
-"rewe-ihr-kaufpark.de": 17,
+"rewe-ihr-kaufpark.de": 16,
 "rewe-rahmati.de": 9,
 "rewe-richrath.de": 9,
 "petz.de": 7,
